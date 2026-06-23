@@ -101,5 +101,5 @@ This project showcases how web applications can be effectively deployed and scal
 
 ## 🔗 Demo and Source Code
 
-- 🎥 [Demo Video](https://drive.google.com/file/d/1nWsseEX5E9_Y9kftlY1sceT1eOETR6F8/view?usp=drivesdk)  
-- 🧾 [GitHub Repository](https://github.com/Adisrri1616/AWS-hosted-Virtual-Classroom-and-Learning-Platform)
+
+- 🧾 [GitHub Repository](https://github.com/Aary23S/AWS-hosted-Virtual-Classroom-and-Learning-Platform-main)
